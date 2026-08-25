@@ -137,7 +137,7 @@ public class PayrollManagement {
                 basicSalary.isEmpty() ||
                 hoursWorked.isEmpty() ||
                 overtimeHours.isEmpty()) {
-            JOptionPane.showMessageDialog(frame,"All fields are required to be filled out.");
+            JOptionPane.showMessageDialog(frame,"All the fields are required to be filled out.");
             return;
         }
         try {
